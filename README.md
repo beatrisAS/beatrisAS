@@ -118,8 +118,25 @@ Uma seleção de projetos que combinam **Machine Learning, análise de dados, Co
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>🎬 Análise de dados de streaming — StreamPlay</h3>
+      <p><b>Análise de Dados · SQL e Power BI</b> · 2026</p>
+      <p>
+        Projeto de análise de dados para investigar padrões de consumo em uma base fictícia de streaming.
+      </p>
+      <p>
+        Inclui análise do volume de visualizações, tempo assistido e taxa de conclusão, com comparações por plano, gênero, dispositivo e período.
+      </p>
+      <p>
+        <code>SQL</code>
+        <code>MySQL</code>
+        <code>Power BI</code>
+        <code>Excel</code>
+      </p>
+      <a href="https://github.com/beatrisAS/Desafio1_API_Streaming_Filmes_Python"><b>Explorar repositório →</b></a>
+    </td>
+    <td width="50%" valign="top">
       <h3>📉 Previsão de cancelamento de clientes</h3>
-      <p><b>Machine Learning</b> · Jul. 2026</p>
+      <p><b>Machine Learning</b> · 2026</p>
       <p>
         Projeto de modelagem preditiva para identificar clientes com risco de cancelamento e apoiar estratégias de retenção.
       </p>
@@ -134,9 +151,11 @@ Uma seleção de projetos que combinam **Machine Learning, análise de dados, Co
       </p>
       <a href="https://github.com/beatrisAS/churn-project"><b>Explorar repositório →</b></a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>☁️ Contador de acessos com AWS</h3>
-      <p><b>Computação em Nuvem e Arquitetura sem Servidor</b> · Set. 2026</p>
+      <p><b>Computação em Nuvem e Arquitetura sem Servidor</b> · 2026</p>
       <p>
         Contador de acessos sem servidor, desenvolvido para acompanhar as visitas a uma aplicação web usando serviços de nuvem da AWS.
       </p>
@@ -151,11 +170,9 @@ Uma seleção de projetos que combinam **Machine Learning, análise de dados, Co
       </p>
       <a href="https://github.com/beatrisAS/TCC_AWS_contador_acessos"><b>Explorar repositório →</b></a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🛒 Comércio eletrônico de autopeças</h3>
-      <p><b>Desenvolvimento de ponta a ponta</b> · 2025–2026</p>
+      <p><b>Desenvolvimento de ponta a ponta</b> · 2024–2026</p>
       <p>
         Plataforma de comércio eletrônico para o setor de autopeças, desenvolvida como projeto integrador universitário.
       </p>
@@ -170,6 +187,8 @@ Uma seleção de projetos que combinam **Machine Learning, análise de dados, Co
       </p>
       <a href="https://github.com/beatrisAS/univesp-pi-3"><b>Explorar repositório →</b></a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🧠 Plataforma de aprendizagem infantil</h3>
       <p><b>Acessibilidade e tecnologia inclusiva</b> · 2025</p>
@@ -190,29 +209,9 @@ Uma seleção de projetos que combinam **Machine Learning, análise de dados, Co
       </p>
       <a href="https://github.com/beatrisAS/Plataforma_Interativa_Infantil"><b>Explorar repositório →</b></a>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎬 Análise de dados de streaming — StreamPlay</h3>
-      <p><b>Análise de Dados · SQL e Power BI</b> · 2026</p>
-      <p>
-       Projeto de análise de dados para investigar padrões de consumo em uma base fictícia de streaming.
-      </p>
-       <p>
-      Inclui análise do volume de visualizações, tempo assistido e taxa de conclusão, com comparações por plano, gênero, dispositivo e período.
-      <p>
-        <p>
-        <code>SQL</code>
-        <code>MySQL</code>
-        <code>Power BI</code>
-        <code>Excel</code>
-      </p>
-      <a href="https://github.com/beatrisAS/Desafio1_API_Streaming_Filmes_Python"><b>Explorar repositório →</b></a>
-    </td>
     <td width="50%" valign="top"></td>
   </tr>
 </table>
-
 <br/>
 
 <!-- ===================== EXPERIÊNCIA ===================== -->
