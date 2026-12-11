@@ -1,4 +1,3 @@
-
 <!-- ===================== CABEÇALHO ===================== -->
 
 <div align="center">
@@ -114,7 +113,7 @@ Atualmente, estou aprofundando meus conhecimentos em Python, análise de dados e
 
 ## 🚀 Projetos em destaque
 
-Uma seleção de projetos que combinam **Machine Learning, Computação em Nuvem e Engenharia de Software**.
+Uma seleção de projetos que combinam **Machine Learning, análise de dados, Computação em Nuvem e Engenharia de Software**.
 
 <table>
   <tr>
@@ -192,6 +191,26 @@ Uma seleção de projetos que combinam **Machine Learning, Computação em Nuvem
       <a href="https://github.com/beatrisAS/Plataforma_Interativa_Infantil"><b>Explorar repositório →</b></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎬 Análise de dados de streaming — StreamPlay</h3>
+      <p><b>Análise de Dados · SQL e Power BI</b> · 2026</p>
+      <p>
+       Projeto de análise de dados para investigar padrões de consumo em uma base fictícia de streaming.
+      </p>
+       <p>
+      Inclui análise do volume de visualizações, tempo assistido e taxa de conclusão, com comparações por plano, gênero, dispositivo e período.
+      <p>
+        <p>
+        <code>SQL</code>
+        <code>MySQL</code>
+        <code>Power BI</code>
+        <code>Excel</code>
+      </p>
+      <a href="https://github.com/beatrisAS/Desafio1_API_Streaming_Filmes_Python"><b>Explorar repositório →</b></a>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 <br/>
@@ -257,4 +276,6 @@ Entre em contato para conversar sobre **Machine Learning, Computação em Nuvem 
 
 
 </div>
+
+
 
