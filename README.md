@@ -23,8 +23,9 @@
   <a href="https://github.com/beatrisAS">
     <img src="https://img.shields.io/badge/GitHub-24143F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-
-  <br/><br/>
+  <a href="https://beatrisantunes.vercel.app">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/>
+  </a>
 
   <img src="https://komarev.com/ghpvc/?username=beatrisAS&style=for-the-badge&color=8B5CF6&label=VISUALIZA%C3%87%C3%95ES+DO+PERFIL" alt="Visualizações do perfil"/>
 
